@@ -1,0 +1,10 @@
+{
+  "compile": "passed",
+  "data_tests_passed": 9,
+  "diff_whitespace": "passed",
+  "new_model_accuracy_available": false,
+  "plot_preflight": "passed: synthetic primary/regression score fixture and archived training telemetry",
+  "ruff_E9_F": "passed",
+  "scorer_and_runtime_tests_passed": 12,
+  "stage": "preflight"
+}

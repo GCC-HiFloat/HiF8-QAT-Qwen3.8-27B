@@ -1,0 +1,10 @@
+{
+  "changed_base_weight_elements": 7236616223,
+  "changed_hif8_codes": 617824235,
+  "complete": true,
+  "hif8_tensors_with_changed_codes": 400,
+  "merged_modules_bit_exact": 400,
+  "nonzero_lora_b_tensors": 400,
+  "quantized_tensors_bit_exact": 401,
+  "scope": "Full saved-parameter merge and fixed-scale encoding equality; not HF/vLLM end-to-end equivalence."
+}

@@ -1,0 +1,72 @@
+{
+  "arms": {
+    "original_bf16": "models/qwen3.8-27b/bf16",
+    "posttrained_hif8": "./training/runs/benchmark8-v2-choice/hif8-model"
+  },
+  "batch_size": 4,
+  "batches": 9698,
+  "choice_generation": {
+    "enable_thinking": false,
+    "max_tokens": 32,
+    "temperature": 0
+  },
+  "count": 38780,
+  "datasets": {
+    "arc": 3548,
+    "boolq": 3270,
+    "gsm8k": 1319,
+    "hellaswag": 10042,
+    "math500": 500,
+    "mmlu": 14042,
+    "piqa": 1838,
+    "sciq": 1000,
+    "socialiqa": 1954,
+    "winogrande": 1267
+  },
+  "kv_cache_dtype": "BF16",
+  "kv_cache_memory_bytes": 8589934592,
+  "math_generation": {
+    "enable_thinking": true,
+    "max_tokens": 32768,
+    "min_p": 0.0,
+    "reasoning_effort": "medium",
+    "temperature": 1.0,
+    "top_k": 20,
+    "top_p": 0.95
+  },
+  "max_model_len": 65536,
+  "method": "Zero-shot chat generation; newly measured paired baseline, not raw-continuation lm-eval scores.",
+  "primary_question_count": 36961,
+  "primary_tasks": [
+    "mmlu",
+    "arc",
+    "hellaswag",
+    "piqa",
+    "winogrande",
+    "boolq",
+    "sciq",
+    "socialiqa"
+  ],
+  "regression_question_count": 1819,
+  "regression_tasks": [
+    "gsm8k",
+    "math500"
+  ],
+  "replicas_per_arm": 4,
+  "retained_prompts_and_seeds_identical": 35826,
+  "schema_version": 2,
+  "sciq_protocol": "No support paragraph; fixed question-specific shuffled choices; closed-book accuracy.",
+  "scope": "Eight non-thinking choice tasks; GSM8K/MATH500 remain thinking-on regression tests, excluded from primary averages.",
+  "scoring": {
+    "choices": "Single option letter with optional trailing period/parenthesis; no inferred answers",
+    "denominator": "All frozen questions; missing/invalid responses are not dropped",
+    "gsm8k": "Last #### numeric final answer, Decimal normalization, final response only",
+    "math500": "Last boxed expression in final response; math-verify 0.8.0 symbolic equivalence",
+    "unfinished_thinking": "Count incorrect when closing think marker is missing"
+  },
+  "seed_rule": "Existing 35,826 questions retain their original IDs, prompt tokens and seeds; new seeds start at 42+35826.",
+  "selection_note": "Replacement experiment follows v1 math regressions; no v2 held-out scores used to choose sources or hyperparameters.",
+  "socialiqa_protocol": "Official labelled validation; never used for training or checkpoint selection.",
+  "task_selection_uses_model_results": true,
+  "tensor_parallel_size": 2
+}

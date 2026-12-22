@@ -1,0 +1,26 @@
+{
+  "after_value": 91.29352560807338,
+  "before_value": 3.6254430345499307,
+  "complete": true,
+  "corrected_field": "primary_question_weighted.candidate_pct",
+  "reason": "Python 3.14.7 / NumPy 2.2.6 aliases a live candidate array during subtraction for large paired aggregates; only primary_question_weighted.candidate_pct is incorrect. Replay unchanged frozen scorer in Python 3.12.14 / NumPy 2.2.6.",
+  "tests": {
+    "files": [
+      "training/tests/test_accuracy.py",
+      "training/tests/test_benchmark_choice_eval.py",
+      "training/tests/test_benchmark_choice_report.py"
+    ],
+    "passed": 10
+  },
+  "unchanged": [
+    "frozen_protocol",
+    "frozen_scoring_sources",
+    "all_model_responses",
+    "both_per_question_score_files",
+    "per_task_metrics",
+    "math_regressions",
+    "macro_averages",
+    "pooled_delta_and_confidence_interval",
+    "all_png_svg_charts"
+  ]
+}

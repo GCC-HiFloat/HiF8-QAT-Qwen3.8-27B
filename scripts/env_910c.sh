@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/env_common.sh"
+export OMP_NUM_THREADS=4
+export HCCL_DETERMINISTIC=strict
+export LCCL_DETERMINISTIC=1
+unset VLLM_ASCEND_GDN_CUSTOM_OP HIF8_KV_CACHE HIF8_DISABLE_KV_CACHE
+export VLLM_ALLOW_INSECURE_SERIALIZATION=1

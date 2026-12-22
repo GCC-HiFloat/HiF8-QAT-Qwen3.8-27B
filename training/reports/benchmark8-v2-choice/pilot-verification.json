@@ -1,0 +1,152 @@
+{
+  "checkpoints": [
+    {
+      "name": "checkpoint-4"
+    },
+    {
+      "name": "checkpoint-8"
+    }
+  ],
+  "complete": true,
+  "hbm_sample_count": 99,
+  "rank_metrics": [
+    {
+      "peak_allocated_gib": 17.62568187713623,
+      "peak_reserved_gib": 23.4609375,
+      "rank": 0,
+      "sampled_hbm_peak_gib": 29.0546875,
+      "scales_frozen": 1.0,
+      "steps": 8
+    },
+    {
+      "peak_allocated_gib": 17.624422073364258,
+      "peak_reserved_gib": 36.509765625,
+      "rank": 1,
+      "sampled_hbm_peak_gib": 41.0693359375,
+      "scales_frozen": 1.0,
+      "steps": 8
+    },
+    {
+      "peak_allocated_gib": 17.586159706115723,
+      "peak_reserved_gib": 35.28125,
+      "rank": 2,
+      "sampled_hbm_peak_gib": 40.072265625,
+      "scales_frozen": 1.0,
+      "steps": 8
+    },
+    {
+      "peak_allocated_gib": 17.64503002166748,
+      "peak_reserved_gib": 35.302734375,
+      "rank": 3,
+      "sampled_hbm_peak_gib": 39.8701171875,
+      "scales_frozen": 1.0,
+      "steps": 8
+    },
+    {
+      "peak_allocated_gib": 17.639992237091064,
+      "peak_reserved_gib": 35.009765625,
+      "rank": 4,
+      "sampled_hbm_peak_gib": 39.830078125,
+      "scales_frozen": 1.0,
+      "steps": 8
+    },
+    {
+      "peak_allocated_gib": 14.727209568023682,
+      "peak_reserved_gib": 35.65625,
+      "rank": 5,
+      "sampled_hbm_peak_gib": 39.79296875,
+      "scales_frozen": 1.0,
+      "steps": 8
+    },
+    {
+      "peak_allocated_gib": 14.63302993774414,
+      "peak_reserved_gib": 36.5703125,
+      "rank": 6,
+      "sampled_hbm_peak_gib": 40.96484375,
+      "scales_frozen": 1.0,
+      "steps": 8
+    },
+    {
+      "peak_allocated_gib": 14.305587768554688,
+      "peak_reserved_gib": 36.001953125,
+      "rank": 7,
+      "sampled_hbm_peak_gib": 40.1357421875,
+      "scales_frozen": 1.0,
+      "steps": 8
+    },
+    {
+      "peak_allocated_gib": 14.227624893188477,
+      "peak_reserved_gib": 35.8125,
+      "rank": 8,
+      "sampled_hbm_peak_gib": 40.2001953125,
+      "scales_frozen": 1.0,
+      "steps": 8
+    },
+    {
+      "peak_allocated_gib": 14.213771343231201,
+      "peak_reserved_gib": 36.626953125,
+      "rank": 9,
+      "sampled_hbm_peak_gib": 40.7734375,
+      "scales_frozen": 1.0,
+      "steps": 8
+    },
+    {
+      "peak_allocated_gib": 14.177247047424316,
+      "peak_reserved_gib": 35.943359375,
+      "rank": 10,
+      "sampled_hbm_peak_gib": 40.33984375,
+      "scales_frozen": 1.0,
+      "steps": 8
+    },
+    {
+      "peak_allocated_gib": 15.509559154510498,
+      "peak_reserved_gib": 36.0078125,
+      "rank": 11,
+      "sampled_hbm_peak_gib": 40.142578125,
+      "scales_frozen": 1.0,
+      "steps": 8
+    },
+    {
+      "peak_allocated_gib": 16.52125072479248,
+      "peak_reserved_gib": 36.31640625,
+      "rank": 12,
+      "sampled_hbm_peak_gib": 40.9482421875,
+      "scales_frozen": 1.0,
+      "steps": 8
+    },
+    {
+      "peak_allocated_gib": 16.76471996307373,
+      "peak_reserved_gib": 36.298828125,
+      "rank": 13,
+      "sampled_hbm_peak_gib": 40.6748046875,
+      "scales_frozen": 1.0,
+      "steps": 8
+    },
+    {
+      "peak_allocated_gib": 17.07798480987549,
+      "peak_reserved_gib": 36.0625,
+      "rank": 14,
+      "sampled_hbm_peak_gib": 40.7470703125,
+      "scales_frozen": 1.0,
+      "steps": 8
+    },
+    {
+      "peak_allocated_gib": 17.06960439682007,
+      "peak_reserved_gib": 36.2421875,
+      "rank": 15,
+      "sampled_hbm_peak_gib": 40.685546875,
+      "scales_frozen": 1.0,
+      "steps": 8
+    }
+  ],
+  "result": {
+    "exit_code": 0,
+    "precision": "hif8_qat",
+    "profile": "pilot"
+  },
+  "run": "./training/runs/benchmark8-v2-choice/pilot-b2",
+  "selected_adapter": "./training/runs/benchmark8-v2-choice/pilot-b2/checkpoint-4",
+  "steps": 8,
+  "verified_at": "run-086ffc9fdec0T02:24:10.940465+00:00",
+  "world_size": 16
+}

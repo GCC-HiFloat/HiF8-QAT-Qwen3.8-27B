@@ -1,0 +1,322 @@
+{
+  "accuracy_available": false,
+  "device_snapshot": {
+    "devices": [
+      {
+        "chip": 0,
+        "device": 0,
+        "hbm_total_mib": 65536,
+        "hbm_used_mib": 30688,
+        "utilization_percent": 98
+      },
+      {
+        "chip": 1,
+        "device": 1,
+        "hbm_total_mib": 65536,
+        "hbm_used_mib": 40686,
+        "utilization_percent": 99
+      },
+      {
+        "chip": 0,
+        "device": 2,
+        "hbm_total_mib": 65536,
+        "hbm_used_mib": 39769,
+        "utilization_percent": 98
+      },
+      {
+        "chip": 1,
+        "device": 3,
+        "hbm_total_mib": 65536,
+        "hbm_used_mib": 39605,
+        "utilization_percent": 97
+      },
+      {
+        "chip": 0,
+        "device": 4,
+        "hbm_total_mib": 65536,
+        "hbm_used_mib": 39708,
+        "utilization_percent": 97
+      },
+      {
+        "chip": 1,
+        "device": 5,
+        "hbm_total_mib": 65536,
+        "hbm_used_mib": 39277,
+        "utilization_percent": 99
+      },
+      {
+        "chip": 0,
+        "device": 6,
+        "hbm_total_mib": 65536,
+        "hbm_used_mib": 40062,
+        "utilization_percent": 99
+      },
+      {
+        "chip": 1,
+        "device": 7,
+        "hbm_total_mib": 65536,
+        "hbm_used_mib": 39694,
+        "utilization_percent": 100
+      },
+      {
+        "chip": 0,
+        "device": 8,
+        "hbm_total_mib": 65536,
+        "hbm_used_mib": 39913,
+        "utilization_percent": 98
+      },
+      {
+        "chip": 1,
+        "device": 9,
+        "hbm_total_mib": 65536,
+        "hbm_used_mib": 39927,
+        "utilization_percent": 99
+      },
+      {
+        "chip": 0,
+        "device": 10,
+        "hbm_total_mib": 65536,
+        "hbm_used_mib": 40182,
+        "utilization_percent": 99
+      },
+      {
+        "chip": 1,
+        "device": 11,
+        "hbm_total_mib": 65536,
+        "hbm_used_mib": 39254,
+        "utilization_percent": 99
+      },
+      {
+        "chip": 0,
+        "device": 12,
+        "hbm_total_mib": 65536,
+        "hbm_used_mib": 40049,
+        "utilization_percent": 99
+      },
+      {
+        "chip": 1,
+        "device": 13,
+        "hbm_total_mib": 65536,
+        "hbm_used_mib": 39585,
+        "utilization_percent": 99
+      },
+      {
+        "chip": 0,
+        "device": 14,
+        "hbm_total_mib": 65536,
+        "hbm_used_mib": 39890,
+        "utilization_percent": 99
+      },
+      {
+        "chip": 1,
+        "device": 15,
+        "hbm_total_mib": 65536,
+        "hbm_used_mib": 40205,
+        "utilization_percent": 98
+      }
+    ]
+  },
+  "metrics_snapshot": {
+    "global_supervised_tokens": 384.0,
+    "qat": {
+      "qat/activation_group_count": 256,
+      "qat/activation_nmse": 0.0,
+      "qat/scales_frozen": 0.0,
+      "qat/weight_count": 401
+    },
+    "ranks": [
+      [
+        63.73942184448242,
+        5417.0,
+        18519.193359375,
+        25748.0,
+        24.0
+      ],
+      [
+        63.508914947509766,
+        4810.0,
+        14891.515625,
+        36384.0,
+        24.0
+      ],
+      [
+        63.49607849121094,
+        4800.0,
+        14872.1474609375,
+        35222.0,
+        24.0
+      ],
+      [
+        63.54854965209961,
+        4660.0,
+        14127.076171875,
+        35308.0,
+        24.0
+      ],
+      [
+        63.53244400024414,
+        4613.0,
+        14087.939453125,
+        35150.0,
+        24.0
+      ],
+      [
+        63.54082489013672,
+        4594.0,
+        14021.00390625,
+        34988.0,
+        24.0
+      ],
+      [
+        63.49015426635742,
+        4564.0,
+        14000.3671875,
+        35512.0,
+        24.0
+      ],
+      [
+        63.52107238769531,
+        4547.0,
+        13999.078125,
+        35410.0,
+        24.0
+      ],
+      [
+        63.481903076171875,
+        4513.0,
+        14006.6416015625,
+        35374.0,
+        24.0
+      ],
+      [
+        63.499210357666016,
+        4480.0,
+        13961.67578125,
+        35630.0,
+        24.0
+      ],
+      [
+        63.50721740722656,
+        4436.0,
+        13949.044921875,
+        35632.0,
+        24.0
+      ],
+      [
+        63.53521728515625,
+        4411.0,
+        13947.755859375,
+        34974.0,
+        24.0
+      ],
+      [
+        63.5398063659668,
+        4397.0,
+        13946.46484375,
+        35514.0,
+        24.0
+      ],
+      [
+        63.49155807495117,
+        4387.0,
+        13945.171875,
+        35294.0,
+        24.0
+      ],
+      [
+        63.4771614074707,
+        4377.0,
+        13942.59375,
+        35356.0,
+        24.0
+      ],
+      [
+        63.51936340332031,
+        4367.0,
+        13940.013671875,
+        35912.0,
+        24.0
+      ]
+    ],
+    "step": 1
+  },
+  "process": {},
+  "rank_steps": [
+    {
+      "rank": 0,
+      "step": 1
+    },
+    {
+      "rank": 1,
+      "step": 1
+    },
+    {
+      "rank": 2,
+      "step": 1
+    },
+    {
+      "rank": 3,
+      "step": 1
+    },
+    {
+      "rank": 4,
+      "step": 1
+    },
+    {
+      "rank": 5,
+      "step": 1
+    },
+    {
+      "rank": 6,
+      "step": 1
+    },
+    {
+      "rank": 7,
+      "step": 1
+    },
+    {
+      "rank": 8,
+      "step": 1
+    },
+    {
+      "rank": 9,
+      "step": 1
+    },
+    {
+      "rank": 10,
+      "step": 1
+    },
+    {
+      "rank": 11,
+      "step": 1
+    },
+    {
+      "rank": 12,
+      "step": 1
+    },
+    {
+      "rank": 13,
+      "step": 1
+    },
+    {
+      "rank": 14,
+      "step": 1
+    },
+    {
+      "rank": 15,
+      "step": 1
+    }
+  ],
+  "stage": "training",
+  "starts_from_original_bf16_without_resume": true,
+  "supervisor": {
+    "data_rows": 242482,
+    "global_batch": 128,
+    "max_steps": 1895,
+    "micro_batch": 2,
+    "run": "./training/runs/benchmark8-v2-choice/training",
+    "stage": "training"
+  },
+  "training_complete": false,
+  "verified_at": "run-086ffc9fdec0T02:32:46.235101+00:00"
+}

@@ -1,0 +1,110 @@
+{
+  "budget_note": "16K/32K output caps and 64K service context are project choices within the native model context, not official minimums",
+  "capacity_validation": {
+    "actual_output_tokens_each": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "devices": [
+      14,
+      15
+    ],
+    "input_tokens_each": 32768,
+    "limits": "Synthetic prefill/capacity check, not sustained 32K decode, task accuracy, BF16 or future formal checkpoints",
+    "model": "training/exports/run-28cea8e5c219-qat-v2-hif8",
+    "output_budget_each": 32768,
+    "peak_allocated_gib": 59.29401731491089,
+    "peak_reserved_gib": 59.572265625,
+    "report": "training/reports/run-654a9b66423b-large-scale-start/deployment-trace-v2.json",
+    "requests": 4
+  },
+  "development_alerts": {
+    "critical_task_drop_percentage_points": 1.0,
+    "macro_drop_percentage_points": 0.5
+  },
+  "gsm8k": {
+    "do_not_selectively_extend_failures": true,
+    "expected_questions": 1319,
+    "prompt_suffix": "\nSolve the problem. End your final answer with #### followed by the numeric answer.",
+    "same_prompts_seeds_and_budget_for_all_models": true,
+    "score": "parse final response after closing think tag; last valid #### numeric value; Decimal normalization; malformed/missing-final counted incorrect"
+  },
+  "kv_cache_dtype": "bfloat16",
+  "kv_memory_strategy": "gpu_memory_utilization=0.88; measure actual available cache; no fixed 1 GiB allocation",
+  "max_model_len": 65536,
+  "max_num_seqs": 4,
+  "metrics": [
+    "pass_at_1_by_seed",
+    "paired_difference_and_bootstrap_95_ci",
+    "macro_mean",
+    "per_task_accuracy",
+    "final_format_errors",
+    "unfinished_thinking",
+    "length_finish_fraction",
+    "output_token_distribution",
+    "throughput",
+    "peak_per_device_hbm"
+  ],
+  "model_family": "Qwen3.8-27B",
+  "name": "qwen38-27b-posttraining-long-generation-v1",
+  "official_revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+  "official_source": "https://huggingface.co/Qwen/Qwen3.8-27B",
+  "profiles": {
+    "development": {
+      "chat_template_kwargs": {
+        "enable_thinking": true,
+        "reasoning_effort": "medium"
+      },
+      "max_tokens": 16384,
+      "min_p": 0.0,
+      "presence_penalty": 0.0,
+      "repetition_penalty": 1.0,
+      "temperature": 1.0,
+      "top_k": 20,
+      "top_p": 0.95
+    },
+    "direct_answer": {
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "max_tokens": 8192,
+      "min_p": 0.0,
+      "presence_penalty": 1.5,
+      "repetition_penalty": 1.0,
+      "temperature": 0.7,
+      "top_k": 20,
+      "top_p": 0.8
+    },
+    "formal_reasoning": {
+      "chat_template_kwargs": {
+        "enable_thinking": true,
+        "reasoning_effort": "xhigh"
+      },
+      "max_tokens": 32768,
+      "min_p": 0.0,
+      "presence_penalty": 0.0,
+      "repetition_penalty": 1.0,
+      "temperature": 1.0,
+      "top_k": 20,
+      "top_p": 0.95
+    }
+  },
+  "required_arms": [
+    "original_bf16",
+    "sft_bf16",
+    "bf16_continuation",
+    "ptq_hif8",
+    "qat_merged_bf16",
+    "qat_hif8"
+  ],
+  "schema_version": 1,
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "status": "predeclared; old HiF8 export 64K startup/32K prefill passed; sustained long decode and formal models pending",
+  "tensor_parallel_size": 2
+}

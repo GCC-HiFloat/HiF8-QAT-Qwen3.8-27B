@@ -1,0 +1,16 @@
+# Validated overlay on torch 2.10.0+cpu / torch-npu 2.10.0.post4, CANN 9.1.0.
+# The base inference environment is never pip-installed into.
+transformers==5.12.1
+accelerate==1.15.0
+peft==0.20.0
+datasets==4.8.4
+tensorboard==2.21.0
+gradio==5.50.0
+trl==0.29.1
+numpy==1.26.4
+ms-swift @ git+https://github.com/modelscope/ms-swift.git@409170095f24b45b8945715341504d99b70a2bc0
+flash-linear-attention @ git+https://github.com/fla-org/flash-linear-attention.git@f3bec720f7847d4f176872b34f002cc580e2cc6e
+qwen-vl-utils==0.0.14
+
+pytest>=8
+matplotlib>=3.8

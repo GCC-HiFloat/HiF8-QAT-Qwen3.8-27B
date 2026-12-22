@@ -1,0 +1,10 @@
+{
+  "train": {
+    "retained_rows": 198791,
+    "same_rows_and_template": true
+  },
+  "val": {
+    "retained_rows": 4060,
+    "same_rows_and_template": true
+  }
+}

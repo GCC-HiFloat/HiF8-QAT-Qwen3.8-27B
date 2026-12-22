@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hif8-qat-qwen3.8-27b"
+version = "0.1.0.dev0"
+description = "Qwen3.8-27B | Ascend HiFloat8 QAT"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+authors = [{name = "lvyufeng", email = "lvyufeng@cqu.edu.cn"}]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/GCC-HiFloat/HiF8-QAT-Qwen3.8-27B"
+
+[project.optional-dependencies]
+torch = ["torch==2.10.0"]
+export = ["safetensors>=0.4.5", "torch==2.10.0"]
+test = ["pytest>=8.0"]
+
+[project.entry-points."vllm.general_plugins"]
+ascend_hif8 = "vllm_ascend_hif8.plugin:register"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "training/tests"]
+pythonpath = ["src", "scripts", "training"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 120

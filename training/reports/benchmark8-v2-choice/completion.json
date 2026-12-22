@@ -1,0 +1,248 @@
+{
+  "complete": true,
+  "deployment": "./training/runs/benchmark8-v2-choice/hif8-model",
+  "devices": 16,
+  "export_audit": {
+    "changed_base_weight_elements": 7236616223,
+    "changed_hif8_codes": 617824235,
+    "complete": true,
+    "hif8_tensors_with_changed_codes": 400,
+    "merged_modules_bit_exact": 400,
+    "nonzero_lora_b_tensors": 400,
+    "quantized_tensors_bit_exact": 401,
+    "scope": "Full saved-parameter merge and fixed-scale encoding equality; not HF/vLLM end-to-end equivalence."
+  },
+  "memory": [
+    {
+      "device": 0,
+      "peak_allocated_gib": 18.40379285812378,
+      "peak_reserved_gib": 44.62109375,
+      "sampled_hbm_peak_gib": 49.458984375,
+      "stage": "training"
+    },
+    {
+      "device": 1,
+      "peak_allocated_gib": 15.908369541168213,
+      "peak_reserved_gib": 54.896484375,
+      "sampled_hbm_peak_gib": 59.048828125,
+      "stage": "training"
+    },
+    {
+      "device": 2,
+      "peak_allocated_gib": 15.65263319015503,
+      "peak_reserved_gib": 53.744140625,
+      "sampled_hbm_peak_gib": 58.1337890625,
+      "stage": "training"
+    },
+    {
+      "device": 3,
+      "peak_allocated_gib": 15.472767353057861,
+      "peak_reserved_gib": 53.822265625,
+      "sampled_hbm_peak_gib": 57.9736328125,
+      "stage": "training"
+    },
+    {
+      "device": 4,
+      "peak_allocated_gib": 14.911993980407715,
+      "peak_reserved_gib": 53.685546875,
+      "sampled_hbm_peak_gib": 58.08984375,
+      "stage": "training"
+    },
+    {
+      "device": 5,
+      "peak_allocated_gib": 14.872908115386963,
+      "peak_reserved_gib": 53.509765625,
+      "sampled_hbm_peak_gib": 57.6533203125,
+      "stage": "training"
+    },
+    {
+      "device": 6,
+      "peak_allocated_gib": 14.766980648040771,
+      "peak_reserved_gib": 54.037109375,
+      "sampled_hbm_peak_gib": 58.4384765625,
+      "stage": "training"
+    },
+    {
+      "device": 7,
+      "peak_allocated_gib": 14.637516498565674,
+      "peak_reserved_gib": 53.939453125,
+      "sampled_hbm_peak_gib": 58.080078125,
+      "stage": "training"
+    },
+    {
+      "device": 8,
+      "peak_allocated_gib": 14.355954647064209,
+      "peak_reserved_gib": 53.8828125,
+      "sampled_hbm_peak_gib": 58.2763671875,
+      "stage": "training"
+    },
+    {
+      "device": 9,
+      "peak_allocated_gib": 14.288702964782715,
+      "peak_reserved_gib": 54.216796875,
+      "sampled_hbm_peak_gib": 58.3701171875,
+      "stage": "training"
+    },
+    {
+      "device": 10,
+      "peak_allocated_gib": 14.16677713394165,
+      "peak_reserved_gib": 54.197265625,
+      "sampled_hbm_peak_gib": 58.599609375,
+      "stage": "training"
+    },
+    {
+      "device": 11,
+      "peak_allocated_gib": 14.034768104553223,
+      "peak_reserved_gib": 53.552734375,
+      "sampled_hbm_peak_gib": 57.693359375,
+      "stage": "training"
+    },
+    {
+      "device": 12,
+      "peak_allocated_gib": 14.057894706726074,
+      "peak_reserved_gib": 54.080078125,
+      "sampled_hbm_peak_gib": 58.47265625,
+      "stage": "training"
+    },
+    {
+      "device": 13,
+      "peak_allocated_gib": 13.905532836914062,
+      "peak_reserved_gib": 53.869140625,
+      "sampled_hbm_peak_gib": 58.0224609375,
+      "stage": "training"
+    },
+    {
+      "device": 14,
+      "peak_allocated_gib": 13.89420223236084,
+      "peak_reserved_gib": 54.41796875,
+      "sampled_hbm_peak_gib": 58.8095703125,
+      "stage": "training"
+    },
+    {
+      "device": 15,
+      "peak_allocated_gib": 13.881606101989746,
+      "peak_reserved_gib": 54.46875,
+      "sampled_hbm_peak_gib": 58.6201171875,
+      "stage": "training"
+    },
+    {
+      "device": 0,
+      "peak_allocated_gib": 33.902018547058105,
+      "peak_reserved_gib": 33.94921875,
+      "sampled_hbm_peak_gib": 38.0380859375,
+      "stage": "original_bf16"
+    },
+    {
+      "device": 1,
+      "peak_allocated_gib": 33.902018547058105,
+      "peak_reserved_gib": 33.94921875,
+      "sampled_hbm_peak_gib": 37.7900390625,
+      "stage": "original_bf16"
+    },
+    {
+      "device": 2,
+      "peak_allocated_gib": 33.9221887588501,
+      "peak_reserved_gib": 33.96875,
+      "sampled_hbm_peak_gib": 38.0478515625,
+      "stage": "original_bf16"
+    },
+    {
+      "device": 3,
+      "peak_allocated_gib": 33.9221887588501,
+      "peak_reserved_gib": 33.96875,
+      "sampled_hbm_peak_gib": 37.8095703125,
+      "stage": "original_bf16"
+    },
+    {
+      "device": 4,
+      "peak_allocated_gib": 33.92279624938965,
+      "peak_reserved_gib": 33.96875,
+      "sampled_hbm_peak_gib": 38.0625,
+      "stage": "original_bf16"
+    },
+    {
+      "device": 5,
+      "peak_allocated_gib": 33.92279624938965,
+      "peak_reserved_gib": 33.96875,
+      "sampled_hbm_peak_gib": 37.80078125,
+      "stage": "original_bf16"
+    },
+    {
+      "device": 6,
+      "peak_allocated_gib": 33.91932821273804,
+      "peak_reserved_gib": 33.96875,
+      "sampled_hbm_peak_gib": 38.0595703125,
+      "stage": "original_bf16"
+    },
+    {
+      "device": 7,
+      "peak_allocated_gib": 33.91932821273804,
+      "peak_reserved_gib": 33.96875,
+      "sampled_hbm_peak_gib": 37.796875,
+      "stage": "original_bf16"
+    },
+    {
+      "device": 8,
+      "peak_allocated_gib": 26.262009143829346,
+      "peak_reserved_gib": 26.619140625,
+      "sampled_hbm_peak_gib": 30.677734375,
+      "stage": "posttrained_hif8"
+    },
+    {
+      "device": 9,
+      "peak_allocated_gib": 26.137454986572266,
+      "peak_reserved_gib": 26.390625,
+      "sampled_hbm_peak_gib": 30.21484375,
+      "stage": "posttrained_hif8"
+    },
+    {
+      "device": 10,
+      "peak_allocated_gib": 26.836897373199463,
+      "peak_reserved_gib": 27.08203125,
+      "sampled_hbm_peak_gib": 31.1474609375,
+      "stage": "posttrained_hif8"
+    },
+    {
+      "device": 11,
+      "peak_allocated_gib": 26.836897373199463,
+      "peak_reserved_gib": 27.287109375,
+      "sampled_hbm_peak_gib": 31.099609375,
+      "stage": "posttrained_hif8"
+    },
+    {
+      "device": 12,
+      "peak_allocated_gib": 26.28205966949463,
+      "peak_reserved_gib": 26.501953125,
+      "sampled_hbm_peak_gib": 30.5595703125,
+      "stage": "posttrained_hif8"
+    },
+    {
+      "device": 13,
+      "peak_allocated_gib": 26.417387008666992,
+      "peak_reserved_gib": 26.75390625,
+      "sampled_hbm_peak_gib": 30.578125,
+      "stage": "posttrained_hif8"
+    },
+    {
+      "device": 14,
+      "peak_allocated_gib": 26.828760147094727,
+      "peak_reserved_gib": 27.064453125,
+      "sampled_hbm_peak_gib": 31.1220703125,
+      "stage": "posttrained_hif8"
+    },
+    {
+      "device": 15,
+      "peak_allocated_gib": 26.828760147094727,
+      "peak_reserved_gib": 27.11328125,
+      "sampled_hbm_peak_gib": 30.9365234375,
+      "stage": "posttrained_hif8"
+    }
+  ],
+  "sample_counts": {
+    "evaluation": 5193,
+    "training": 18335
+  },
+  "scope": "Eight primary tasks and two separately reported math regressions; two model arms only.",
+  "selected_adapter": "./training/runs/benchmark8-v2-choice/training/checkpoint-1600",
+  "training_steps": 1895
+}

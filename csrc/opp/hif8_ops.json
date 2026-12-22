@@ -1,0 +1,590 @@
+[
+  {
+    "input_desc": [
+      {
+        "format": [
+          "ND",
+          "ND"
+        ],
+        "name": "x",
+        "param_type": "required",
+        "type": [
+          "float16",
+          "bfloat16"
+        ]
+      }
+    ],
+    "op": "Hif8DynamicQuant",
+    "output_desc": [
+      {
+        "format": [
+          "ND",
+          "ND"
+        ],
+        "name": "data",
+        "param_type": "required",
+        "type": [
+          "uint8",
+          "uint8"
+        ]
+      },
+      {
+        "format": [
+          "ND",
+          "ND"
+        ],
+        "name": "token_scale",
+        "param_type": "required",
+        "type": [
+          "float",
+          "float"
+        ]
+      }
+    ]
+  },
+  {
+    "input_desc": [
+      {
+        "format": [
+          "ND",
+          "ND"
+        ],
+        "name": "x",
+        "param_type": "required",
+        "type": [
+          "float16",
+          "bfloat16"
+        ]
+      },
+      {
+        "format": [
+          "ND",
+          "ND"
+        ],
+        "name": "fixed_scale",
+        "param_type": "required",
+        "type": [
+          "float",
+          "float"
+        ]
+      }
+    ],
+    "op": "Hif8StaticQuant",
+    "output_desc": [
+      {
+        "format": [
+          "ND",
+          "ND"
+        ],
+        "name": "data",
+        "param_type": "required",
+        "type": [
+          "uint8",
+          "uint8"
+        ]
+      },
+      {
+        "format": [
+          "ND",
+          "ND"
+        ],
+        "name": "row_scale",
+        "param_type": "required",
+        "type": [
+          "float",
+          "float"
+        ]
+      }
+    ]
+  },
+  {
+    "attr": [
+      {
+        "name": "output_dtype",
+        "param_type": "required",
+        "type": "int"
+      }
+    ],
+    "input_desc": [
+      {
+        "format": [
+          "ND",
+          "ND",
+          "ND",
+          "ND"
+        ],
+        "name": "activation",
+        "param_type": "required",
+        "type": [
+          "uint8",
+          "uint8",
+          "uint8",
+          "uint8"
+        ]
+      },
+      {
+        "format": [
+          "ND",
+          "ND",
+          "ND",
+          "ND"
+        ],
+        "name": "weight",
+        "param_type": "required",
+        "type": [
+          "uint8",
+          "uint8",
+          "uint8",
+          "uint8"
+        ]
+      },
+      {
+        "format": [
+          "ND",
+          "ND",
+          "ND",
+          "ND"
+        ],
+        "name": "token_scale",
+        "param_type": "required",
+        "type": [
+          "float",
+          "float",
+          "float",
+          "float"
+        ]
+      },
+      {
+        "format": [
+          "ND",
+          "ND",
+          "ND",
+          "ND"
+        ],
+        "name": "channel_scale",
+        "param_type": "required",
+        "type": [
+          "float",
+          "float",
+          "float",
+          "float"
+        ]
+      },
+      {
+        "format": [
+          "ND",
+          "ND",
+          "ND",
+          "ND"
+        ],
+        "name": "bias",
+        "param_type": "optional",
+        "type": [
+          "float16",
+          "float16",
+          "bfloat16",
+          "bfloat16"
+        ]
+      }
+    ],
+    "op": "SoftHif8Gemv",
+    "output_desc": [
+      {
+        "format": [
+          "ND",
+          "ND",
+          "ND",
+          "ND"
+        ],
+        "name": "y",
+        "param_type": "required",
+        "type": [
+          "float16",
+          "bfloat16",
+          "float16",
+          "bfloat16"
+        ]
+      }
+    ]
+  },
+  {
+    "attr": [
+      {
+        "name": "output_dtype",
+        "param_type": "required",
+        "type": "int"
+      }
+    ],
+    "input_desc": [
+      {
+        "format": [
+          "ND",
+          "ND",
+          "ND",
+          "ND"
+        ],
+        "name": "activation",
+        "param_type": "required",
+        "type": [
+          "uint8",
+          "uint8",
+          "uint8",
+          "uint8"
+        ]
+      },
+      {
+        "format": [
+          "ND",
+          "ND",
+          "ND",
+          "ND"
+        ],
+        "name": "weight",
+        "param_type": "required",
+        "type": [
+          "uint8",
+          "uint8",
+          "uint8",
+          "uint8"
+        ]
+      },
+      {
+        "format": [
+          "ND",
+          "ND",
+          "ND",
+          "ND"
+        ],
+        "name": "token_scale",
+        "param_type": "required",
+        "type": [
+          "float",
+          "float",
+          "float",
+          "float"
+        ]
+      },
+      {
+        "format": [
+          "ND",
+          "ND",
+          "ND",
+          "ND"
+        ],
+        "name": "channel_scale",
+        "param_type": "required",
+        "type": [
+          "float",
+          "float",
+          "float",
+          "float"
+        ]
+      },
+      {
+        "format": [
+          "ND",
+          "ND",
+          "ND",
+          "ND"
+        ],
+        "name": "bias",
+        "param_type": "optional",
+        "type": [
+          "float16",
+          "float16",
+          "bfloat16",
+          "bfloat16"
+        ]
+      }
+    ],
+    "op": "SoftHif8Gemm",
+    "output_desc": [
+      {
+        "format": [
+          "ND",
+          "ND",
+          "ND",
+          "ND"
+        ],
+        "name": "y",
+        "param_type": "required",
+        "type": [
+          "float16",
+          "bfloat16",
+          "float16",
+          "bfloat16"
+        ]
+      }
+    ]
+  },
+  {
+    "attr": [
+      {
+        "name": "output_dtype",
+        "param_type": "required",
+        "type": "int"
+      }
+    ],
+    "input_desc": [
+      {
+        "format": [
+          "ND",
+          "ND",
+          "ND",
+          "ND"
+        ],
+        "name": "activation",
+        "param_type": "required",
+        "type": [
+          "uint8",
+          "uint8",
+          "uint8",
+          "uint8"
+        ]
+      },
+      {
+        "format": [
+          "ND",
+          "ND",
+          "ND",
+          "ND"
+        ],
+        "name": "weight",
+        "param_type": "required",
+        "type": [
+          "uint8",
+          "uint8",
+          "uint8",
+          "uint8"
+        ]
+      },
+      {
+        "format": [
+          "ND",
+          "ND",
+          "ND",
+          "ND"
+        ],
+        "name": "token_scale",
+        "param_type": "required",
+        "type": [
+          "float",
+          "float",
+          "float",
+          "float"
+        ]
+      },
+      {
+        "format": [
+          "ND",
+          "ND",
+          "ND",
+          "ND"
+        ],
+        "name": "channel_scale",
+        "param_type": "required",
+        "type": [
+          "float",
+          "float",
+          "float",
+          "float"
+        ]
+      },
+      {
+        "format": [
+          "ND",
+          "ND",
+          "ND",
+          "ND"
+        ],
+        "name": "bias",
+        "param_type": "optional",
+        "type": [
+          "float16",
+          "float16",
+          "bfloat16",
+          "bfloat16"
+        ]
+      }
+    ],
+    "op": "SoftHif8PrefillGemm",
+    "output_desc": [
+      {
+        "format": [
+          "ND",
+          "ND",
+          "ND",
+          "ND"
+        ],
+        "name": "y",
+        "param_type": "required",
+        "type": [
+          "float16",
+          "bfloat16",
+          "float16",
+          "bfloat16"
+        ]
+      }
+    ]
+  },
+  {
+    "attr": [
+      {
+        "name": "output_dtype",
+        "param_type": "required",
+        "type": "int"
+      }
+    ],
+    "input_desc": [
+      {
+        "format": [
+          "ND",
+          "ND"
+        ],
+        "name": "activation",
+        "param_type": "required",
+        "type": [
+          "float16",
+          "bfloat16"
+        ]
+      },
+      {
+        "format": [
+          "ND",
+          "ND"
+        ],
+        "name": "weight",
+        "param_type": "required",
+        "type": [
+          "uint8",
+          "uint8"
+        ]
+      },
+      {
+        "format": [
+          "ND",
+          "ND"
+        ],
+        "name": "channel_scale",
+        "param_type": "required",
+        "type": [
+          "float",
+          "float"
+        ]
+      },
+      {
+        "format": [
+          "ND",
+          "ND"
+        ],
+        "name": "bias",
+        "param_type": "optional",
+        "type": [
+          "float16",
+          "bfloat16"
+        ]
+      }
+    ],
+    "op": "SoftHif8FusedGemm",
+    "output_desc": [
+      {
+        "format": [
+          "ND",
+          "ND"
+        ],
+        "name": "y",
+        "param_type": "required",
+        "type": [
+          "float16",
+          "bfloat16"
+        ]
+      }
+    ]
+  },
+  {
+    "attr": [
+      {
+        "name": "output_dtype",
+        "param_type": "required",
+        "type": "int"
+      }
+    ],
+    "input_desc": [
+      {
+        "format": [
+          "ND",
+          "ND"
+        ],
+        "name": "activation",
+        "param_type": "required",
+        "type": [
+          "float16",
+          "bfloat16"
+        ]
+      },
+      {
+        "format": [
+          "ND",
+          "ND"
+        ],
+        "name": "weight",
+        "param_type": "required",
+        "type": [
+          "uint8",
+          "uint8"
+        ]
+      },
+      {
+        "format": [
+          "ND",
+          "ND"
+        ],
+        "name": "fixed_scale",
+        "param_type": "required",
+        "type": [
+          "float",
+          "float"
+        ]
+      },
+      {
+        "format": [
+          "ND",
+          "ND"
+        ],
+        "name": "channel_scale",
+        "param_type": "required",
+        "type": [
+          "float",
+          "float"
+        ]
+      },
+      {
+        "format": [
+          "ND",
+          "ND"
+        ],
+        "name": "bias",
+        "param_type": "optional",
+        "type": [
+          "float16",
+          "bfloat16"
+        ]
+      }
+    ],
+    "op": "SoftHif8StaticFusedGemm",
+    "output_desc": [
+      {
+        "format": [
+          "ND",
+          "ND"
+        ],
+        "name": "y",
+        "param_type": "required",
+        "type": [
+          "float16",
+          "bfloat16"
+        ]
+      }
+    ]
+  }
+]

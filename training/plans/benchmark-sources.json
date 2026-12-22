@@ -1,0 +1,229 @@
+{
+  "overlap_note": {
+    "dataset_card_text": "auxiliary_train: auxiliary multiple-choice training questions from ARC, MC_TEST, OBQA, RACE, etc.",
+    "requirement": "Deduplicate across all selected sources and exclude matches to reserved benchmark splits and the existing frozen 50k regression corpus before train/dev split.",
+    "source": "https://huggingface.co/datasets/cais/mmlu/blob/c30699e8356da336a370243923dbaf21066bb9fe/README.md"
+  },
+  "reserved_evaluation": {
+    "AIME": {
+      "decision": "Reserve for evaluation; fix year/version separately."
+    },
+    "CMMLU": {
+      "count_method": "CSV data rows excluding one header per file; counted from local copies.",
+      "local_raw_csv_root": "eval_data/qwen35_eight/cmmlu/raw",
+      "source": "https://github.com/haonan-li/CMMLU",
+      "splits": {
+        "dev": {
+          "csv_files": 67,
+          "rows": 335
+        },
+        "test": {
+          "csv_files": 67,
+          "rows": 11582
+        }
+      }
+    },
+    "GPQA": {
+      "decision": "Reserve for evaluation; gated data not fetched in this audit.",
+      "source": "https://github.com/idavidrein/gpqa"
+    },
+    "MATH500": {
+      "actual_jsonl_rows": 500,
+      "file_bytes": 446564,
+      "source": "https://huggingface.co/datasets/HuggingFaceH4/MATH-500/resolve/6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be/test.jsonl"
+    }
+  },
+  "scope": "Eight candidate training families; no full-corpus download, deduplication, answer audit or target-tokenizer count performed for this selection.",
+  "size_definition": "Sum of Hugging Face dataset_info.splits[].num_bytes for selected training splits, not compressed download size or converted SFT JSONL size. MB is decimal.",
+  "sources": [
+    {
+      "metadata_num_bytes": 161000625,
+      "name": "MMLU auxiliary",
+      "raw_rows": 99842,
+      "repository": "cais/mmlu",
+      "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "selected_splits": [
+        {
+          "config": "all",
+          "metadata_num_bytes": 161000625,
+          "num_examples": 99842,
+          "split": "auxiliary_train"
+        }
+      ],
+      "source_api": "https://huggingface.co/api/datasets/cais/mmlu",
+      "source_card": "https://huggingface.co/datasets/cais/mmlu/blob/c30699e8356da336a370243923dbaf21066bb9fe/README.md"
+    },
+    {
+      "metadata_num_bytes": 3963202,
+      "name": "GSM8K",
+      "raw_rows": 7473,
+      "repository": "openai/gsm8k",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "selected_splits": [
+        {
+          "config": "main",
+          "metadata_num_bytes": 3963202,
+          "num_examples": 7473,
+          "split": "train"
+        }
+      ],
+      "source_api": "https://huggingface.co/api/datasets/openai/gsm8k",
+      "source_card": "https://huggingface.co/datasets/openai/gsm8k/blob/740312add88f781978c0658806c59bc2815b9866/README.md"
+    },
+    {
+      "metadata_num_bytes": 968760,
+      "name": "ARC",
+      "raw_rows": 3370,
+      "repository": "allenai/ai2_arc",
+      "revision": "210d026faf9955653af8916fad021475a3f00453",
+      "selected_splits": [
+        {
+          "config": "ARC-Easy",
+          "metadata_num_bytes": 619000,
+          "num_examples": 2251,
+          "split": "train"
+        },
+        {
+          "config": "ARC-Challenge",
+          "metadata_num_bytes": 349760,
+          "num_examples": 1119,
+          "split": "train"
+        }
+      ],
+      "source_api": "https://huggingface.co/api/datasets/allenai/ai2_arc",
+      "source_card": "https://huggingface.co/datasets/allenai/ai2_arc/blob/210d026faf9955653af8916fad021475a3f00453/README.md"
+    },
+    {
+      "metadata_num_bytes": 43232624,
+      "name": "HellaSwag",
+      "raw_rows": 39905,
+      "repository": "Rowan/hellaswag",
+      "revision": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+      "selected_splits": [
+        {
+          "config": "default",
+          "metadata_num_bytes": 43232624,
+          "num_examples": 39905,
+          "split": "train"
+        }
+      ],
+      "source_api": "https://huggingface.co/api/datasets/Rowan/hellaswag",
+      "source_card": "https://huggingface.co/datasets/Rowan/hellaswag/blob/218ec52e09a7e7462a5400043bb9a69a41d06b76/README.md"
+    },
+    {
+      "metadata_num_bytes": 4104026,
+      "name": "PIQA",
+      "raw_rows": 16113,
+      "repository": "ybisk/piqa",
+      "revision": "2e8ac2dffd59bac8c3c6714948f4c551a0848bb0",
+      "selected_splits": [
+        {
+          "config": "plain_text",
+          "metadata_num_bytes": 4104026,
+          "num_examples": 16113,
+          "split": "train"
+        }
+      ],
+      "source_api": "https://huggingface.co/api/datasets/ybisk/piqa",
+      "source_card": "https://huggingface.co/datasets/ybisk/piqa/blob/2e8ac2dffd59bac8c3c6714948f4c551a0848bb0/README.md"
+    },
+    {
+      "metadata_num_bytes": 5185752,
+      "name": "WinoGrande",
+      "raw_rows": 40398,
+      "repository": "allenai/winogrande",
+      "revision": "01e74176c63542e6b0bcb004dcdea22d94fb67b5",
+      "selected_splits": [
+        {
+          "config": "winogrande_xl",
+          "metadata_num_bytes": 5185752,
+          "num_examples": 40398,
+          "split": "train"
+        }
+      ],
+      "source_api": "https://huggingface.co/api/datasets/allenai/winogrande",
+      "source_card": "https://huggingface.co/datasets/allenai/winogrande/blob/01e74176c63542e6b0bcb004dcdea22d94fb67b5/README.md"
+    },
+    {
+      "metadata_num_bytes": 5829584,
+      "name": "BoolQ",
+      "raw_rows": 9427,
+      "repository": "google/boolq",
+      "revision": "35b264d03638db9f4ce671b711558bf7ff0f80d5",
+      "selected_splits": [
+        {
+          "config": "default",
+          "metadata_num_bytes": 5829584,
+          "num_examples": 9427,
+          "split": "train"
+        }
+      ],
+      "source_api": "https://huggingface.co/api/datasets/google/boolq",
+      "source_card": "https://huggingface.co/datasets/google/boolq/blob/35b264d03638db9f4ce671b711558bf7ff0f80d5/README.md"
+    },
+    {
+      "metadata_num_bytes": 5984772,
+      "name": "MATH",
+      "raw_rows": 7500,
+      "repository": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "selected_splits": [
+        {
+          "config": "algebra",
+          "metadata_num_bytes": 955021,
+          "num_examples": 1744,
+          "split": "train"
+        },
+        {
+          "config": "counting_and_probability",
+          "metadata_num_bytes": 667385,
+          "num_examples": 771,
+          "split": "train"
+        },
+        {
+          "config": "geometry",
+          "metadata_num_bytes": 1077241,
+          "num_examples": 870,
+          "split": "train"
+        },
+        {
+          "config": "intermediate_algebra",
+          "metadata_num_bytes": 1157476,
+          "num_examples": 1295,
+          "split": "train"
+        },
+        {
+          "config": "number_theory",
+          "metadata_num_bytes": 595793,
+          "num_examples": 869,
+          "split": "train"
+        },
+        {
+          "config": "prealgebra",
+          "metadata_num_bytes": 715611,
+          "num_examples": 1205,
+          "split": "train"
+        },
+        {
+          "config": "precalculus",
+          "metadata_num_bytes": 816245,
+          "num_examples": 746,
+          "split": "train"
+        }
+      ],
+      "source_api": "https://huggingface.co/api/datasets/EleutherAI/hendrycks_math",
+      "source_card": "https://huggingface.co/datasets/EleutherAI/hendrycks_math/blob/21a5633873b6a120296cce3e2df9d5550074f4a3/README.md"
+    }
+  ],
+  "status": "selection_and_metadata_audit_only",
+  "total": {
+    "families": 8,
+    "gsm8k_plus_math_rows_with_worked_solutions": 14973,
+    "metadata_MiB": 219.60196018218994,
+    "metadata_decimal_MB": 230.269345,
+    "metadata_num_bytes": 230269345,
+    "raw_rows_before_dedup_and_eval_exclusion": 224028,
+    "token_count": null,
+    "unique_eligible_training_rows": null
+  }
+}

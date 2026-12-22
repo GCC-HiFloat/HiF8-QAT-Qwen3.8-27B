@@ -1,0 +1,29 @@
+{
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 16,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "binaryDir": "${sourceDir}/build_out",
+      "cacheVariables": {
+        "ASCEND_CANN_PACKAGE_PATH": "/usr/local/Ascend/cann-9.0.0",
+        "ASCEND_COMPUTE_UNIT": "ascend910b",
+        "ASCEND_PACK_SHARED_LIBRARY": false,
+        "ASCEND_PYTHON_EXECUTABLE": "python3",
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_INSTALL_PREFIX": "${sourceDir}/build_out",
+        "ENABLE_BINARY_PACKAGE": true,
+        "ENABLE_CROSS_COMPILE": false,
+        "ENABLE_SOURCE_PACKAGE": false,
+        "ENABLE_TEST": false,
+        "vendor_name": "vllm_ascend_hif8"
+      },
+      "displayName": "Ascend HiFloat8 custom OPP",
+      "generator": "Unix Makefiles",
+      "name": "default"
+    }
+  ],
+  "version": 1
+}
